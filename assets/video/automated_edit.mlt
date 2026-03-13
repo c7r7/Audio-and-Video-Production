@@ -1,0 +1,18 @@
+<?xml version="1.0" ?>
+<mlt>
+  <profile description="HD 1080p 25 fps" width="1920" height="1080" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="16" display_aspect_den="9" frame_rate_num="25" frame_rate_den="1" colorspace="709"/>
+  <playlist id="playlist0">
+    <entry producer="clip1_producer" in="00:00:00.000" out="00:00:05.000"/>
+    <entry producer="clip2_producer" in="00:00:04.000" out="00:00:10.000"/>
+  </playlist>
+  <tractor id="tractor0" global_feed="1">
+    <track producer="playlist0"/>
+    <transition>
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="mlt_service">luma</property>
+      <property name="in">00:00:04.000</property>
+      <property name="out">00:00:05.000</property>
+    </transition>
+  </tractor>
+</mlt>

@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<lmms-project version="1.2.2">
+  <head timesig_numerator="4" timesig_denominator="4" mastervol="100" masterpitch="0" bpm="120"/>
+  <song>
+    <trackcontainer type="song">
+      <track name="AI Synth" type="instrumenttrack">
+        <instrument name="tripleoscillator"/>
+        <pattern pos="0" steps="16" muted="0">
+          <note pos="0" key="45" len="192" vol="100" pan="0"/>
+          <note pos="384" key="48" len="192" vol="100" pan="0"/>
+          <note pos="768" key="52" len="384" vol="100" pan="0"/>
+        </pattern>
+      </track>
+    </trackcontainer>
+  </song>
+</lmms-project>
